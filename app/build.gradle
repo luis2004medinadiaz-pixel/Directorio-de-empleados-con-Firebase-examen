@@ -1,0 +1,62 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.uth.directorioempleados'
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.uth.directorioempleados"
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+// El plugin de Firebase solo se aplica cuando existe app/google-services.json.
+// El proyecto incluye un archivo de ejemplo: reemplázalo por el tuyo real.
+if (file('google-services.json').exists()) {
+    apply plugin: 'com.google.gms.google-services'
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+    implementation 'androidx.fragment:fragment:1.8.5'
+    implementation 'androidx.activity:activity:1.9.3'
+
+    // Firebase (Authentication + Realtime Database)
+    implementation platform('com.google.firebase:firebase-bom:35.3.0')
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-database'
+
+    // Google Maps (variante opcional conservada en MapaGoogleActivity)
+    implementation 'com.google.android.gms:play-services-maps:20.1.0'
+
+    // Mapa gratuito con OpenStreetMap (sin API Key ni facturación)
+    implementation 'org.osmdroid:osmdroid-android:6.1.20'
+}

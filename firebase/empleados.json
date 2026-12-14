@@ -1,0 +1,23 @@
+{
+  "emp-carlos": {
+    "id": "emp-carlos",
+    "nombre": "Carlos Mejía",
+    "cargo": "Gerente de Ventas",
+    "latitud": 14.0716,
+    "longitud": -87.1923
+  },
+  "emp-ana": {
+    "id": "emp-ana",
+    "nombre": "Ana Torres",
+    "cargo": "Contadora",
+    "latitud": 14.09,
+    "longitud": -87.2047
+  },
+  "emp-luis": {
+    "id": "emp-luis",
+    "nombre": "Luis Fernández",
+    "cargo": "Técnico de Soporte",
+    "latitud": 14.0608,
+    "longitud": -87.2172
+  }
+}

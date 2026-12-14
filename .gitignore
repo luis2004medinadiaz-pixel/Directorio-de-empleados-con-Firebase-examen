@@ -1,0 +1,28 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.iml
+*.hprof
+
+# IDE
+.idea/
+.DS_Store
+
+# Configuración local (rutas del SDK de cada equipo)
+local.properties
+
+# Firmas y claves
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# APK/AAB generados
+*.apk
+*.aab
+app/release/

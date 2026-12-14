@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "748005295958",
+    "firebase_url": "https://directorio-empleados-da5e4-default-rtdb.firebaseio.com",
+    "project_id": "directorio-empleados-da5e4",
+    "storage_bucket": "directorio-empleados-da5e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748005295958:android:b3c4d28ea5312ad1c238f7",
+        "android_client_info": {
+          "package_name": "com.uth.directorioempleados"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDITHvc1RpSmWLGVaolF2VNLUA6z7h5d6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
